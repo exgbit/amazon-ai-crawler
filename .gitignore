@@ -1,0 +1,29 @@
+# Node modules and caches
+node_modules/
+
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Runtime artifacts
+amazon_products.json
+ai_selectors.json
+cookies.json
+error_page_*.html
+debug_page.html
+AGENTS.md
+
+# Logs & temp
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# macOS
+.DS_Store
+
+# Playwright traces/screenshots
+playwright-report/
+trace.zip

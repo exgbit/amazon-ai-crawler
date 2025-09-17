@@ -1,0 +1,19 @@
+{
+  "name": "amazon-bestsellers-crawler",
+  "version": "1.0.0",
+  "description": "Headful Playwright crawler that scrapes Amazon Best Sellers with LLM-generated selectors.",
+  "type": "module",
+  "scripts": {
+    "start": "node amazon-ai-crawler.mjs",
+    "check": "node --check amazon-ai-crawler.mjs"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.2",
+    "openai": "^5.20.3",
+    "playwright": "^1.55.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}
